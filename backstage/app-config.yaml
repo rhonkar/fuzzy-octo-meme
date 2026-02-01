@@ -86,6 +86,10 @@ catalog:
       target: ../../catalog/entities/groups.yaml
       rules:
         - allow: [Group]
+    - type: url
+      target: https://github.com/rhonkar/backstage-software-templates/blob/main/python-app/template.yaml
+      rules:
+        - allow: [Template]
 
 #catalog:
 #  import:
